@@ -1,0 +1,18 @@
+# Lixo do Python
+__pycache__/
+*.pyc
+
+# Banco de dados (O histórico é local, quem baixar o código cria o seu)
+*.db
+*.sqlite3
+
+# Imagens geradas localmente (O gráfico é dinâmico)
+*.png
+
+# Configurações do PyCharm e VS Code
+.idea/
+.vscode/
+
+# Ambientes virtuais
+venv/
+.env
